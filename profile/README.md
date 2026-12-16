@@ -6,30 +6,22 @@
 
 Open-source mobile apps and games, made in Tunisia.
 
+[Website](https://kvrlabs.github.io) · [Find a first task](https://kvrlabs.github.io/#tasks) · [How to contribute](https://kvrlabs.github.io/#steps)
+
 </div>
 
-## BeadsLeads
+## Apps and games
 
-<a href="https://kvrlabs.github.io/BeadsLeadsAndroid/"><img src="beadsleads.png" alt="BeadsLeads 2" width="640"></a>
+| | Project | What it is | Made with | Status |
+|---|---|---|---|---|
+| <img src="beadsleads-icon.png" alt="" width="56"> | **BeadsLeads**<br>[Code](https://github.com/KVRLabs/BeadsLeadsAndroid) · [Website](https://kvrlabs.github.io/BeadsLeadsAndroid/) | A strategy board game: three beads each, one line to make. Play the CPU or a friend. | Kotlin, Jetpack Compose | Open for contributions |
+| <img src="gainy.svg" alt="" width="56"> | **Gainy**<br>[Code](https://github.com/KVRLabs/gainy) | A workout tracker with routines, rest timers, personal records and an AI assistant. | Kotlin, Jetpack Compose, Gemini | Open for contributions |
+| <img src="tryout.svg" alt="" width="56"> | **TryOut** | The idea: see how clothes look on you before you put them on, with the help of AI. | Kotlin Multiplatform, Ktor | Early prototype, code not public yet |
 
-Three beads each, nine points, one line to make. Play the CPU on three levels, or a friend on the same phone.
+## Take part
 
-- Learn it in a minute, with a tutorial you play on the real board
-- Review your games and see the better move
-- Choose your beads, board and background
-- In English, French and Arabic
-- No ads, no account, no internet needed
+New to mobile development? Pick a project, take a [small task](https://kvrlabs.github.io/#tasks), and put your work in a real app or game.
+Testing, translating and reporting bugs count too.
 
-<p>
-<img src="1-game.png" alt="A game on the honey board" width="200">
-<img src="2-night.png" alt="A game with the ice board at night" width="200">
-<img src="3-learn.png" alt="The tutorial" width="200">
-</p>
-
-[Website](https://kvrlabs.github.io/BeadsLeadsAndroid/) · [Source code](https://github.com/KVRLabs/BeadsLeadsAndroid) · [Privacy policy](https://kvrlabs.github.io/BeadsLeadsAndroid/privacy/)
-
-Made for Android in Kotlin and Jetpack Compose. Coming soon to HUAWEI AppGallery.
-
-## Say hello
-
-Found a bug or have an idea? [Open an issue](https://github.com/KVRLabs/BeadsLeadsAndroid/issues).
+- Found a bug? Open an issue in [BeadsLeads](https://github.com/KVRLabs/BeadsLeadsAndroid/issues) or [Gainy](https://github.com/KVRLabs/gainy/issues).
+- Have an idea for another app or game? [Tell us about it](https://github.com/KVRLabs/.github/issues/new).
